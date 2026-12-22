@@ -1,0 +1,9 @@
+# BTI Elevators - canonical URL and legacy URL redirects
+RewriteEngine On
+
+# Use the HTML homepage as the directory index
+DirectoryIndex index.html
+
+# Redirect legacy PHP URLs to the current HTML pages
+RewriteRule ^index\.php$ / [R=301,L,NC]
+RewriteRule ^(material-handling|hydraulic-stacture-elevators|home-hydraulic-lift)\.php$ /$1.html [R=301,L,NC]
